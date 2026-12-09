@@ -1,3 +1,4 @@
+using UnityEditor.ShaderGraph.Internal;
 using UnityEngine;
 
 public class PlayerController : MonoBehaviour
@@ -9,6 +10,9 @@ public class PlayerController : MonoBehaviour
     }
 
     // Update is called once per frame
+
+    public float speed = 5.0f; // Speed of the vehicle
+
     void Update()
     {
         // Move the vehicle forward
