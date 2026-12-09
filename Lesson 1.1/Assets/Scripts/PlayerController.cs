@@ -1,5 +1,6 @@
 using UnityEditor.ShaderGraph.Internal;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 
 public class PlayerController : MonoBehaviour
@@ -15,6 +16,8 @@ public class PlayerController : MonoBehaviour
     public float speed = 5.0f; // Speed of the vehicle
 
     public float turnspeed;
+
+    public ImputAction MoveAction;
     void Update()
     {
         // Move the vehicle forward
