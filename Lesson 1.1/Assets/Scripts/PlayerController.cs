@@ -25,6 +25,6 @@ public class PlayerController : MonoBehaviour
 
         // Move the vehicle forward
         transform.Translate(Vector3.forward * Time.deltaTime * speed * moveInput.y);
-        transform.Translate(Vector3.right * Time.deltaTime * turnspeed * moveInput.x);
+        transform.Rotate(Vector3.up * Time.deltaTime * turnspeed * moveInput.x);
     }
 }
