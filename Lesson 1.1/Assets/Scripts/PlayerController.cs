@@ -17,7 +17,7 @@ public class PlayerController : MonoBehaviour
 
     public float turnspeed;
 
-    public ImputAction MoveAction;
+    public InputAction MoveAction;
     void Update()
     {
         // Move the vehicle forward
