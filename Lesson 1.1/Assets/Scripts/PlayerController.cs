@@ -1,30 +1,34 @@
-using UnityEditor.ShaderGraph.Internal;
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-
 public class PlayerController : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-
-    public float speed = 5.0f; // Speed of the vehicle
-
-    public float turnspeed;
+    public float speed = 5.0f;
+    public float turnSpeed = 100.0f;
 
     public InputAction MoveAction;
     public Vector2 moveInput;
+
+    void OnEnable()
+    {
+        MoveAction.Enable();
+    }
+
+    void OnDisable()
+    {
+        MoveAction.Disable();
+    }
+
     void Update()
     {
         moveInput = MoveAction.ReadValue<Vector2>();
 
-        // Move the vehicle forward
+        // Move the vehicle forward and backward
         transform.Translate(Vector3.forward * Time.deltaTime * speed * moveInput.y);
-        transform.Rotate(Vector3.up * Time.deltaTime * turnspeed * moveInput.x);
+
+        // Turn the vehicle left and right
+        transform.Rotate(Vector3.up * Time.deltaTime * turnSpeed * moveInput.x);
     }
 }
+
