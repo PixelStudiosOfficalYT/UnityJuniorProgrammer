@@ -18,8 +18,11 @@ public class PlayerController : MonoBehaviour
     public float turnspeed;
 
     public InputAction MoveAction;
+    public Vector2 moveInput;
     void Update()
     {
+        moveInput = MoveAction.ReadValue<Vector2>();
+
         // Move the vehicle forward
         transform.Translate(Vector3.forward * Time.deltaTime * speed);
         transform.Translate(Vector3.right * Time.deltaTime * turnspeed);
