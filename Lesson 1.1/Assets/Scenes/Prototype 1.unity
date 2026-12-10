@@ -647,7 +647,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 999060b42943d6a4ca4e87be9a3ac7f1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FollowPlayer
-  player: {fileID: 0}
+  player: {fileID: 1766526174}
 --- !u!1001 &754596912
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1478,7 +1478,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   speed: 5
-  turnspeed: 0
+  turnSpeed: 100
   MoveAction:
     m_Name: Move
     m_Type: 0
@@ -1568,6 +1568,7 @@ MonoBehaviour:
       m_Action: Move
       m_Flags: 8
     m_Flags: 0
+  moveInput: {x: 0, y: 0}
 --- !u!54 &1766526176
 Rigidbody:
   m_ObjectHideFlags: 0
